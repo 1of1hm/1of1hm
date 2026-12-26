@@ -3,6 +3,7 @@
 I’m Hamza, I am a Cyber Security Engineer and a  Computer Science student at Brunel University of London.
 
 **LinkedIn:** [Hamza Mohamed](https://linkedin.com/in/hamza-mohamed-60bb8926b)
+📄 [Download my CV](https://github.com/1of1hm/1of1hm/raw/main/Hamza_Mohamed_CV%20%282%29.pdf)
 
 ---
 
