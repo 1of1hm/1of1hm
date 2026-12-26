@@ -13,10 +13,10 @@ I’m Hamza, I am a Cyber Security Engineer and a  Computer Science student at B
 - 🛠️ Previously an IT Technician Assistant at Rosedale College
 - Have Experience in IT support/Available to work in that field
 - I have skills in Operating Systems: Windows (proficient), Linux (foundational), macOS (familiar)
-Hardware & Software Support: PC assembly, peripheral setup, OS installation, application configuration, driver management
-Networking: TCP/IP, DNS, firewalls, network connectivity diagnostics, intrusion detection concepts
-Programming & Data: Java, Python, React, HTML, SQL, SPSS; debugging, Agile methodologies
-Security & Access Management: User account provisioning, access control, IT security protocols, data protection compliance
+- Hardware & Software Support: PC assembly, peripheral setup, OS installation, application configuration, driver management
+- Networking: TCP/IP, DNS, firewalls, network connectivity diagnostics, intrusion detection concepts
+- Programming & Data: Java, Python, React, HTML, SQL, SPSS; debugging, Agile methodologies
+- Security & Access Management: User account provisioning, access control, IT security protocols, data protection compliance
 
 
 ## Tech Stack
